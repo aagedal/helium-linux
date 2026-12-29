@@ -13,7 +13,7 @@ setup_environment
 write_local_gn_args() {
     write_gn_args
     # Local development overrides: no LTO/CFI, no symbols, smaller output.
-    sed -i -e '/^is_official_build=/d' -e '/^symbol_level=/d' "${_out_dir}/args.gn"
+    sed -i -e '/^is_official_build=/d' -e '/^symbol_level=/d' -e '/^v8_symbol_level=/d' "${_out_dir}/args.gn"
     cat >> "${_out_dir}/args.gn" <<'EOF'
 is_official_build=false
 symbol_level=0
