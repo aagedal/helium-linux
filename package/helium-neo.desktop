@@ -113,6 +113,7 @@ Comment[zh_TW]=連線到網際網路
 
 Exec=helium-neo %U
 StartupNotify=true
+StartupWMClass=helium-neo
 Terminal=false
 Icon=helium-neo
 Type=Application
